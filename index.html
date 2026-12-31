@@ -34,7 +34,7 @@
 
   <section class="highlight">
     <h2>The short version</h2>
-    <p><strong>WannaBox does not collect, transmit, sell or share any personal data.</strong> It has no account system, no analytics, no ads and no internet permission. Everything you add stays on your device.</p>
+    <p><strong>WannaBox does not collect, sell or share any personal data.</strong> It has no account system, no analytics and no ads. Everything you add stays on your device. The app uses the internet only to look up public cover art and to open links you choose to tap.</p>
   </section>
 
   <section>
@@ -44,12 +44,17 @@
 
   <section>
     <h2>2. Internet access and third parties</h2>
-    <p>WannaBox does not request the Android <code>INTERNET</code> permission. The app contains no advertising SDK, analytics SDK, crash-reporting SDK or social login. We do not use cookies or trackers.</p>
+    <p>WannaBox uses the internet for two purposes only:</p>
+    <ul>
+      <li><strong>Cover art lookup:</strong> when you add a title, the app sends that title text to public catalogue services (Google Books, Open Library, Wikipedia, iTunes Search, Steam Store) to find a public cover image. The resulting image URL is cached on your device. No account, device identifier, contacts or usage data is sent.</li>
+      <li><strong>Links you tap:</strong> "Where to find it" links open public websites (such as JustWatch, Google, YouTube, Netflix, Prime Video, JioHotstar, Goodreads, Amazon, Spotify, Apple Podcasts, Listen Notes) in your browser. Those sites have their own privacy policies. WannaBox does not track what you tap.</li>
+    </ul>
+    <p>The app contains no advertising SDK, analytics SDK, crash-reporting SDK or social login. We do not use cookies or trackers. If a lookup fails or you are offline, the app simply shows a built-in icon and keeps working.</p>
   </section>
 
   <section>
     <h2>3. Device permissions</h2>
-    <p>WannaBox requests no sensitive device permissions. Backup export and import use Android's system file picker, which lets you choose exactly where a backup file is saved or read. The app only accesses the file you select.</p>
+    <p>WannaBox requests only the <code>INTERNET</code> permission for the cover-art lookup and outbound links described above. It does not request location, contacts, camera, microphone or storage permissions. Backup export and import use Android's system file picker, which lets you choose exactly where a backup file is saved or read.</p>
   </section>
 
   <section>
